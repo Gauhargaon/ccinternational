@@ -47,3 +47,26 @@ if(contactForm){
     contactForm.reset();
   });
 }
+
+//shared footer
+document.addEventListener("DOMContentLoaded", function () {
+
+  const footer = document.getElementById("shared-footer");
+
+  if (footer) {
+    fetch("footer.html")
+      .then(response => {
+        if (!response.ok) {
+          throw new Error("Could not load footer.html");
+        }
+        return response.text();
+      })
+      .then(data => {
+        footer.innerHTML = data;
+      })
+      .catch(error => {
+        console.error("Footer loading error:", error);
+      });
+  }
+
+});

@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marble Collection — C&amp;C International</title>
+<meta name="description" content="Explore the C&C International marble collection, including rare Beige Natural Quartzite from India.">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+.marble-featured-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 70px;
+}
+.marble-featured-card {
+  width: 100%;
+  max-width: 650px;
+  position: relative;
+}
+.special-collection-badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 5;
+  padding: 9px 14px;
+  background: var(--gold, #B78445);
+  color: #fff;
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: 3px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+.marble-featured-card .material-image {
+  min-height: 390px;
+}
+.marble-featured-card .material-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.marble-collection-title {
+  margin-bottom: 28px;
+}
+.marble-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.marble-grid .material-card {
+  min-width: 0;
+}
+.marble-grid .material-image {
+  height: 230px;
+}
+.marble-grid .swatch-body {
+  padding: 22px;
+}
+.marble-grid .swatch-body h3 {
+  margin-bottom: 8px;
+}
+.marble-grid .swatch-body p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.marble-coming-soon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 230px;
+  background: #f3f4f7;
+  color: #6d7180;
+  font-family: var(--font-mono, monospace);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+@media (max-width: 1000px) {
+  .marble-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  .marble-grid {
+    grid-template-columns: 1fr;
+  }
+  .marble-featured-card {
+    max-width: 100%;
+  }
+  .marble-featured-card .material-image {
+    min-height: 300px;
+  }
+  .special-collection-badge {
+    top: 12px;
+    right: 12px;
+    font-size: 9px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="C&C International home">
+      <img class="brand-full" src="assets/logo-full.png" alt="C&C International Ltd. logo">
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links" style="list-style:none;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+
+        <li class="nav-item-dropdown">
+          <a href="products.html" class="active">
+            Products <span class="caret">▾</span>
+          </a>
+
+          <ul class="dropdown-menu">
+            <li class="dropdown-submenu">
+              <a href="products.html#stone">
+                Stones <span class="submenu-caret">›</span>
+              </a>
+
+              <ul class="submenu-menu">
+                <li><a href="marble.html">Marble</a></li>
+                <li><a href="granite.html">Granite</a></li>
+                <li><a href="engineered.html">Engineered Stone</a></li>
+              </ul>
+            </li>
+
+            <li><a href="products.html#chemicals">Chemicals</a></li>
+          </ul>
+        </li>
+
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero hero">
+  <svg class="hero-strata"
+       viewBox="0 0 1440 640"
+       preserveAspectRatio="none"
+       xmlns="http://www.w3.org/2000/svg"
+       aria-hidden="true">
+    <rect width="1440" height="640" fill="#00083F"/>
+    <path d="M0,160 C240,140 480,180 720,150 C960,125 1200,170 1440,145 L1440,0 L0,0 Z" fill="#0B1550"/>
+    <path d="M0,340 C240,310 480,355 720,320 C960,295 1200,335 1440,305 L1440,145 C1200,170 960,125 720,150 C480,180 240,140 0,160 Z" fill="#2A3574"/>
+    <path d="M0,520 C240,495 480,535 720,500 C960,475 1200,510 1440,485 L1440,305 C1200,335 960,295 720,320 C480,355 240,310 0,340 Z" fill="#767B8C"/>
+    <path d="M0,640 L1440,640 L1440,485 C1200,510 960,475 720,500 C480,535 240,495 0,520 Z" fill="#B18045"/>
+  </svg>
+
+  <div class="wrap">
+    <span class="eyebrow">Stone Collection —</span>
+    <h1>Marble Collection</h1>
+    <p class="lead">
+      Formed naturally over millions of years, marble is valued for its distinctive veining, rich tones, and enduring elegance. No two pieces are exactly alike, giving every surface a character of its own.
+    </p>
+    <p style="margin-top:18px;">
+      <a href="products.html#stone"
+         style="color:var(--gold-light); font-family:var(--font-mono); font-size:13px; text-transform:uppercase; letter-spacing:0.06em;">
+        ← Back to Stone Division
+      </a>
+    </p>
+  </div>
+</section>
+
+<section class="section section-stone">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">Current Collection</span>
+      <h2>C&C Signature Collection</h2>
+    </div>
+
+    <!-- C&C SPECIAL COLLECTION -->
+    <div class="marble-featured-wrap">
+      <article class="swatch-card reveal material-card featured-material marble-featured-card">
+
+        <div class="special-collection-badge">
+          C&amp;C Special Collection
+        </div>
+
+        <div class="swatch material-image">
+          <img src="assets/products/beige-natural-quartzite.png"
+               alt="Beige Natural Quartzite from India">
+        </div>
+
+        <div class="swatch-body">
+          <span class="swatch-tag rare-tag">Rare &amp; Exotic</span>
+
+          <h3>Beige Natural Quartzite</h3>
+
+          <p>
+             Quarried from a single exclusive source in India, this rare natural stone
+  is available from only one quarry in the world. C&amp;C holds the sole
+  distributorship for Beige Natural Quartzite in Korea, making it an
+  exceptionally exclusive choice for premium architectural and interior
+  applications.
+          </p>
+
+          <div class="swatch-spec">
+            <span>Origin: India</span>
+            <span>Category: Rare / Exotic Natural Stone</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+
+      </article>
+    </div>
+
+    <!-- OTHER MARBLES -->
+    <div class="marble-collection-title reveal">
+      <span class="eyebrow">Marble Collection</span>
+      <h2>More selected marbles</h2>
+    </div>
+
+    <div class="marble-grid">
+
+      <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/crema-marfil.png"
+               alt="Crema Marfil marble from Spain">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Crema Marfil</h3>
+          <div class="swatch-spec">
+            <span>Origin: Spain</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/del-cream.png"
+               alt="Del Cream marble from Oman">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Del Cream</h3>
+          <div class="swatch-spec">
+            <span>Origin: Oman</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+
+         <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/nero-marquina.png"
+               alt="Nero Marquina marble from Spain">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Nero Marquina</h3>
+          <div class="swatch-spec">
+            <span>Origin: Spain</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+        <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/rainforest-brown.png"
+               alt="Rainforest Brown marble from India">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Rainforest Brown</h3>
+          <div class="swatch-spec">
+            <span>Origin: India</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/rainforest-green.png"
+               alt="Rainforest Green marble from India">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Rainforest Green</h3>
+          <div class="swatch-spec">
+            <span>Origin: India</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/marron-emperado-dark.png"
+               alt="Marron Emperado Dark marble from Spain">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Marron Emperado Dark</h3>
+          <div class="swatch-spec">
+            <span>Origin: Spain</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+         <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/green-marble.png"
+               alt="Green Marble from India">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Marble</span>
+          <h3>Green Marble</h3>
+          <div class="swatch-spec">
+            <span>Origin: Spain</span>
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+   
+
+  </div>
+</section>
+
+
+<section class="stone-formats-section section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Available Formats</span>
+      <h2>Available formats</h2>
+      <p class="formats-intro">Available in a range of formats to meet different architectural and project requirements.</p>
+    </div>
+
+    <div class="format-grid">
+      <article class="format-card reveal">
+        <span class="format-number">01</span>
+        <h3>BLOCK</h3>
+        <p>Quarried blocks for custom processing and large-scale projects.</p>
+      </article>
+
+      <article class="format-card reveal">
+        <span class="format-number">02</span>
+        <h3>SLAB</h3>
+        <div class="format-specs">
+          <span>1600 × 2400 mm</span>
+          <span>1200 × 3000 mm</span>
+          <strong>Thickness: <b>20 / 30 mm</b></strong>
+        </div>
+      </article>
+
+      <article class="format-card reveal">
+        <span class="format-number">03</span>
+        <h3>CUT TO SIZE</h3>
+        <div class="format-specs">
+          <span>300 × 300 mm</span>
+          <span>600 × 600 mm</span>
+          <span>600 × 900 mm</span>
+          <span>600 × 1200 mm</span>
+          <strong>Thickness: <b>20 / 30 mm</b></strong>
+        </div>
+      </article>
+    </div>
+
+    <div class="finishes-block reveal">
+      <div class="section-head">
+        <span class="eyebrow">Surface Finishes</span>
+        <h2>Surface finishes</h2>
+      </div>
+
+      <div class="finish-grid">
+        <article class="finish-card">
+          <span class="finish-mark">01</span>
+          <div>
+            <h3>POLISHED</h3>
+            <p>A smooth, reflective surface that enhances the stone's natural color and veining.</p>
+          </div>
+        </article>
+
+        <article class="finish-card">
+          <span class="finish-mark">02</span>
+          <div>
+            <h3>FLAMED / BURNED</h3>
+            <p>A thermally treated surface with a textured, natural appearance.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stone-formats-section {
+  padding-top: 30px;
+  padding-bottom: 100px;
+}
+.formats-intro {
+  max-width: 620px;
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #656a78;
+}
+.format-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 42px;
+}
+.format-card {
+  position: relative;
+  min-height: 285px;
+  padding: 34px 30px;
+  background: #fff;
+  border: 1px solid #e2e4e9;
+  box-shadow: 0 12px 30px rgba(8, 26, 90, 0.06);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.format-card:hover {
+  transform: translateY(-4px);
+  border-color: #c8cbd3;
+  box-shadow: 0 18px 38px rgba(8, 26, 90, 0.10);
+}
+.format-number,
+.finish-mark {
+  display: block;
+  margin-bottom: 26px;
+  color: var(--gold, #B78445);
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+.format-card h3,
+.finish-card h3 {
+  margin-bottom: 18px;
+  color: #081A5A;
+  font-size: 19px;
+  letter-spacing: .04em;
+}
+.format-card p,
+.finish-card p {
+  margin: 0;
+  color: #656a78;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.format-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #4e5361;
+  font-family: var(--font-mono, monospace);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.format-specs strong {
+  margin-top: 10px;
+  color: #081A5A;
+  font-family: inherit;
+  font-weight: 500;
+}
+.format-specs strong b {
+  font-weight: 700;
+}
+.finishes-block {
+  margin-top: 88px;
+}
+.finish-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+}
+.finish-card {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  gap: 10px;
+  padding: 30px;
+  background: #f7f8fa;
+  border-top: 2px solid #B78445;
+}
+.finish-card .finish-mark {
+  margin-bottom: 0;
+}
+@media (max-width: 800px) {
+  .format-grid,
+  .finish-grid {
+    grid-template-columns: 1fr;
+  }
+  .format-card {
+    min-height: auto;
+  }
+}
+</style>
+
+<section class="cta-band">
+  <div class="wrap" style="position:relative; z-index:2;">
+    <h2>Interested in this material?</h2>
+    <p>Contact us for current availability, dimensions, finishes, pricing, and shipment options.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+    </div>
+  </div>
+</section>
+
+
+<div id="shared-footer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

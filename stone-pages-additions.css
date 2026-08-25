@@ -1,0 +1,17 @@
+
+/* Stone category and collection pages */
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stone-category-card { color: inherit; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.stone-category-card:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: 0 18px 44px rgba(8,26,90,.14); }
+.stone-category-card .swatch-spec span { color: var(--gold); font-weight: 600; }
+.material-image { height: 360px; background: #eef0f4; }
+.material-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.material-card { overflow: hidden; }
+.featured-material { border-color: var(--gold); }
+.rare-tag { color: var(--gold) !important; }
+.collection-update-note { margin-top: 44px; padding: 32px; border: 1px solid var(--silver); background: #fff; text-align: center; box-shadow: 0 12px 34px rgba(8,26,90,.08); }
+.collection-update-note h3 { margin: 8px 0 10px; }
+@media (max-width: 760px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .material-image { height: 280px; }
+}

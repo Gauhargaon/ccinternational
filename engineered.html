@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Engineered Stone Collection — C&amp;C International</title>
+<meta name="description" content="Explore engineered stone surfaces supplied by C&amp;C International, sourced to specification for architectural and interior applications.">
+
+<link rel="stylesheet" href="styles.css">
+
+<style>
+  /* Engineered Stone collection */
+  .engineered-feature {
+    max-width: 760px;
+    margin: 0 auto 52px;
+  }
+
+  .engineered-visual {
+    min-height: 360px;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 20% 25%, rgba(255,255,255,.75) 0 1px, transparent 2px),
+      radial-gradient(circle at 70% 60%, rgba(255,255,255,.55) 0 1px, transparent 2px),
+      repeating-linear-gradient(
+        135deg,
+        rgba(130,130,130,.10) 0,
+        rgba(130,130,130,.10) 1px,
+        transparent 1px,
+        transparent 18px
+      ),
+      linear-gradient(145deg, #f4f3ef 0%, #dddcd7 48%, #c9c7c0 100%);
+    background-size: 150px 150px, 190px 190px, auto, auto;
+  }
+
+  .engineered-visual::after {
+    content: "ENGINEERED SURFACE";
+    position: absolute;
+    right: 22px;
+    bottom: 20px;
+    padding: 8px 12px;
+    background: rgba(0,8,63,.82);
+    color: #fff;
+    font-family: var(--font-mono, monospace);
+    font-size: 10px;
+    letter-spacing: .10em;
+    text-transform: uppercase;
+  }
+
+  .engineered-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .engineered-coming-soon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 230px;
+    background: #f3f4f7;
+    color: #6d7180;
+    font-family: var(--font-mono, monospace);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
+
+  .engineered-grid .swatch-body {
+    padding: 22px;
+  }
+
+  .engineered-grid h3 {
+    margin-bottom: 8px;
+  }
+
+  .engineered-grid p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 1000px) {
+    .engineered-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 650px) {
+    .engineered-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .engineered-visual {
+      min-height: 300px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="C&amp;C International home">
+      <img class="brand-full" src="assets/logo-full.png" alt="C&amp;C International Ltd. logo">
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links" style="list-style:none;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+
+        <li class="nav-item-dropdown">
+          <a href="products.html" class="active">
+            Products <span class="caret">▾</span>
+          </a>
+
+          <ul class="dropdown-menu">
+            <li class="dropdown-submenu">
+              <a href="products.html#stone">
+                Stones <span class="submenu-caret">›</span>
+              </a>
+
+              <ul class="submenu-menu">
+                <li><a href="marble.html">Marble</a></li>
+                <li><a href="granite.html">Granite</a></li>
+                <li><a href="engineered.html">Engineered Stone</a></li>
+              </ul>
+            </li>
+
+            <li><a href="products.html#chemicals">Chemicals</a></li>
+          </ul>
+        </li>
+
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+<section class="page-hero hero">
+  <svg class="hero-strata"
+       viewBox="0 0 1440 640"
+       preserveAspectRatio="none"
+       xmlns="http://www.w3.org/2000/svg"
+       aria-hidden="true">
+
+    <rect width="1440" height="640" fill="#00083F"/>
+
+    <path d="M0,160 C240,140 480,180 720,150 C960,125 1200,170 1440,145 L1440,0 L0,0 Z"
+          fill="#0B1550"/>
+
+    <path d="M0,340 C240,310 480,355 720,320 C960,295 1200,335 1440,305 L1440,145 C1200,170 960,125 720,150 C480,180 240,140 0,160 Z"
+          fill="#2A3574"/>
+
+    <path d="M0,520 C240,495 480,535 720,500 C960,475 1200,510 1440,485 L1440,305 C1200,335 960,295 720,320 C480,355 240,310 0,340 Z"
+          fill="#767B8C"/>
+
+    <path d="M0,640 L1440,640 L1440,485 C1200,510 960,475 720,500 C480,535 240,495 0,520 Z"
+          fill="#B18045"/>
+  </svg>
+
+  <div class="wrap">
+    <span class="eyebrow">Stone Collection — </span>
+
+    <h1>Engineered Stone Collection</h1>
+
+    <p class="lead">
+      Engineered stone brings together refined aesthetics and engineered performance. 
+      With carefully controlled patterns, colors, and finishes, 
+      it offers a versatile solution for contemporary architectural and interior spaces
+    </p>
+
+    <p style="margin-top:18px;">
+      <a href="products.html#stone"
+         style="color:var(--gold-light); font-family:var(--font-mono); font-size:13px; text-transform:uppercase; letter-spacing:0.06em;">
+        ← Back to Stone Division
+      </a>
+    </p>
+  </div>
+</section>
+
+
+<section class="section section-stone">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">Current Collection</span>
+      <h2>Selected engineered stones</h2>
+   
+    </div>
+
+
+    <div class="engineered-feature reveal">
+
+      </article>
+    </div>
+
+
+    <div class="reveal collection-update-note">
+      
+    </div>
+
+
+    <div class="engineered-grid" style="margin-top:60px;">
+
+     <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/bronte.png"
+               alt="Bronte engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Bronte</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/perlato-appia.png"
+               alt="Perlato Appia engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Perlato Appia</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+     <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/grigio-carnico.png"
+               alt="Grigio Carnico engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Grigio Carnico</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+     <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/breccia-aurora.png"
+               alt="Breccia Aurora engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Breccia Aurora</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/fior-di-pesco.png"
+               alt="Fior di Pesco engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Fior di Pesco</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/bianco-titanio.png"
+               alt="Bianco Titanio engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Bianco Titanio</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/grey-pearl.png"
+               alt="Grey Pearl engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Grey Pearl</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/rigoletto-brown.png"
+               alt="Rigoletto Brown engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Rigoletto Brown</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/rigoletto-beige.png"
+               alt="Rigoletto Beige engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Rigoletto Beige</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/grigio-fontane.png"
+               alt="Grigio Fontane engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Grigio Fontane</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/brown-sugar.png"
+               alt="Brown Sugar engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Brown Sugar</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/white-spice.png"
+               alt="White Spice engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>White Spice</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/trocadero.png"
+               alt="Trocadero engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Trocadero</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/bianco-carrara.png"
+               alt="Bianco Carrara engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Bianco Carrara</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/brooklyn.png"
+               alt="Brooklyn engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Brooklyn</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/harlem.png"
+               alt="Harlem engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Harlem</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/bramante.png"
+               alt="Bramante engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Bramante</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+       <article class="swatch-card reveal material-card">
+        <div class="swatch material-image">
+          <img src="assets/products/deira.png"
+               alt="Deira engineered stone from Italy">
+        </div>
+        <div class="swatch-body">
+          <span class="swatch-tag">Engineered Stone</span>
+          <h3>Deira</h3>
+          <div class="swatch-spec">
+            <span>Availability: On Request</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="stone-formats-section section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Available Formats</span>
+      <h2>Available formats</h2>
+      <p class="formats-intro">Available in a range of formats to meet different architectural and project requirements.</p>
+    </div>
+
+    <div class="format-grid">
+      <article class="format-card reveal">
+        <span class="format-number">01</span>
+        <h3>BLOCK</h3>
+        <p>Quarried blocks for custom processing and large-scale projects.</p>
+      </article>
+
+      <article class="format-card reveal">
+        <span class="format-number">02</span>
+        <h3>SLAB</h3>
+        <div class="format-specs">
+          <span>1600 × 2400 mm</span>
+          <span>1200 × 3000 mm</span>
+          <strong>Thickness: <b>20 / 30 mm</b></strong>
+        </div>
+      </article>
+
+      <article class="format-card reveal">
+        <span class="format-number">03</span>
+        <h3>CUT TO SIZE</h3>
+        <div class="format-specs">
+          <span>300 × 300 mm</span>
+          <span>600 × 600 mm</span>
+          <span>600 × 900 mm</span>
+          <span>600 × 1200 mm</span>
+          <strong>Thickness: <b>20 / 30 mm</b></strong>
+        </div>
+      </article>
+    </div>
+
+    <div class="finishes-block reveal">
+      <div class="section-head">
+        <span class="eyebrow">Surface Finishes</span>
+        <h2>Surface finishes</h2>
+      </div>
+
+      <div class="finish-grid">
+        <article class="finish-card">
+          <span class="finish-mark">01</span>
+          <div>
+            <h3>POLISHED</h3>
+            <p>A smooth, reflective surface that enhances the stone's natural color and veining.</p>
+          </div>
+        </article>
+
+        <article class="finish-card">
+          <span class="finish-mark">02</span>
+          <div>
+            <h3>FLAMED / BURNED</h3>
+            <p>A thermally treated surface with a textured, natural appearance.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stone-formats-section {
+  padding-top: 30px;
+  padding-bottom: 100px;
+}
+.formats-intro {
+  max-width: 620px;
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #656a78;
+}
+.format-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 42px;
+}
+.format-card {
+  position: relative;
+  min-height: 285px;
+  padding: 34px 30px;
+  background: #fff;
+  border: 1px solid #e2e4e9;
+  box-shadow: 0 12px 30px rgba(8, 26, 90, 0.06);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.format-card:hover {
+  transform: translateY(-4px);
+  border-color: #c8cbd3;
+  box-shadow: 0 18px 38px rgba(8, 26, 90, 0.10);
+}
+.format-number,
+.finish-mark {
+  display: block;
+  margin-bottom: 26px;
+  color: var(--gold, #B78445);
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+.format-card h3,
+.finish-card h3 {
+  margin-bottom: 18px;
+  color: #081A5A;
+  font-size: 19px;
+  letter-spacing: .04em;
+}
+.format-card p,
+.finish-card p {
+  margin: 0;
+  color: #656a78;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.format-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #4e5361;
+  font-family: var(--font-mono, monospace);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.format-specs strong {
+  margin-top: 10px;
+  color: #081A5A;
+  font-family: inherit;
+  font-weight: 500;
+}
+.format-specs strong b {
+  font-weight: 700;
+}
+.finishes-block {
+  margin-top: 88px;
+}
+.finish-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+}
+.finish-card {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  gap: 10px;
+  padding: 30px;
+  background: #f7f8fa;
+  border-top: 2px solid #B78445;
+}
+.finish-card .finish-mark {
+  margin-bottom: 0;
+}
+@media (max-width: 800px) {
+  .format-grid,
+  .finish-grid {
+    grid-template-columns: 1fr;
+  }
+  .format-card {
+    min-height: auto;
+  }
+}
+</style>
+
+<section class="cta-band">
+  <div class="wrap" style="position:relative; z-index:2;">
+    <h2>Looking for a specific engineered stone?</h2>
+
+    <p>
+      Contact us with your preferred color, pattern, thickness, finish,
+      quantity, and delivery destination.
+    </p>
+
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+    </div>
+  </div>
+</section>
+
+
+<div id="shared-footer"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
